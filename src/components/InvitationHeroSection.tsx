@@ -348,7 +348,7 @@ export function InvitationHeroSection() {
           className="pointer-events-none select-none absolute inset-x-0 bottom-[4.5%] z-30 flex flex-col items-center text-center will-change-transform"
         >
           <p className="font-serif-inv text-[11px] sm:text-sm tracking-[0.14em] uppercase text-[#6B0F0D] mb-1.5 font-medium">
-            WEDDING DATE
+            DATE
           </p>
           <div className="relative inline-flex items-center justify-center w-[58%] sm:w-[52%] max-w-[350px]">
             <img
@@ -362,7 +362,7 @@ export function InvitationHeroSection() {
             <div className="absolute inset-0 flex items-center justify-center gap-1.5 sm:gap-3 px-3 text-[#6B0F0D] font-serif-inv text-[12px] min-[390px]:text-[13px] sm:text-xl font-semibold tracking-wide">
               <span className="inline-block w-2.5 sm:w-5 h-[1px] bg-[#C8962E]" />
               <span className="whitespace-nowrap">
-                29<sup className="text-[0.72em]">th</sup> November 2026
+                13<sup className="text-[0.72em]">th</sup> December 2026
               </span>
               <span className="inline-block w-2.5 sm:w-5 h-[1px] bg-[#C8962E]" />
             </div>
