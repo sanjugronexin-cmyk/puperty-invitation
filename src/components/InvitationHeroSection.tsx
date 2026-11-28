@@ -29,7 +29,6 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Tamil Image 1 - Reveal from bottom
   const tamil1Y = useTransform(
     scrollYProgress,
     [0, 0.05, 0.2, 1],
@@ -42,7 +41,6 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Tamil Image 2 - Reveal after Image 1
   const tamil2Y = useTransform(
     scrollYProgress,
     [0, 0.1, 0.25, 1],
@@ -55,7 +53,6 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Ornamental Divider - Reveal after Image 2
   const dividerY = useTransform(
     scrollYProgress,
     [0, 0.15, 0.3, 1],
@@ -68,7 +65,6 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Tamil Image 3 - Reveal after Divider
   const tamil3Y = useTransform(
     scrollYProgress,
     [0, 0.2, 0.35, 1],
@@ -81,7 +77,6 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Tamil Image 4 - Final Reveal
   const tamil4Y = useTransform(
     scrollYProgress,
     [0, 0.25, 0.4, 1],
@@ -94,7 +89,30 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Left-side banana leaf & brass lamp slide in from left
+  const ornament2Y = useTransform(
+    scrollYProgress,
+    [0, 0.3, 0.45, 1],
+    ["20px", "20px", "0px", "0px"],
+  );
+
+  const ornament2Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.3, 0.45, 1],
+    [0, 0, 1, 1],
+  );
+
+  const tamil5Y = useTransform(
+    scrollYProgress,
+    [0, 0.35, 0.5, 1],
+    ["30px", "30px", "0px", "0px"],
+  );
+
+  const tamil5Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.35, 0.5, 1],
+    [0, 0, 1, 1],
+  );
+
   const leftX = useTransform(
     scrollYProgress,
     [0, 0.1, 0.46, 1],
@@ -106,35 +124,10 @@ export function InvitationHeroSection() {
     [0, 0, 1, 1],
   );
 
-  // Right-side banana leaf & brass lamp slide in from right
   const rightX = useTransform(
     scrollYProgress,
     [0, 0.1, 0.46, 1],
     ["72px", "72px", "0px", "0px"],
-  );
-
-  // Watercolor floral ground backdrop rises gently and stays settled
-  const floralBgY = useTransform(
-    scrollYProgress,
-    [0, 0.1, 0.46, 1],
-    ["36px", "36px", "0px", "0px"],
-  );
-  const floralBgOpacity = useTransform(
-    scrollYProgress,
-    [0, 0.1, 0.4, 1],
-    [0, 0, 1, 1],
-  );
-
-  // Temple background: reveals from bottom -> top on scroll, then drifts slowly upward & fades smoothly while moving to 3rd section
-  const templeBgY = useTransform(
-    scrollYProgress,
-    [0, 0.08, 0.44, 0.62, 1],
-    ["95px", "95px", "0px", "-14px", "-115px"],
-  );
-  const templeBgOpacity = useTransform(
-    scrollYProgress,
-    [0, 0.08, 0.38, 0.62, 0.96, 1],
-    [0, 0, 1, 1, 0, 0],
   );
 
   // Standing couple rises smoothly from bottom and stays settled
@@ -193,11 +186,27 @@ export function InvitationHeroSection() {
 
         {/* Tamil Typography - Staggered Scroll Reveal */}
         <div
-          className="relative z-30 pt-[9.5dvh] sm:pt-[10.5dvh]
+          className="relative z-30 pt-[7.5dvh] sm:pt-[8.5dvh]
   px-4 flex flex-col items-center justify-center
   gap-2 sm:gap-3 pointer-events-none select-none"
         >
           {/* Tamil Image 1 */}
+          <motion.img
+            src="/assets/couple/dec-lotus.png"
+            alt="Tamil invitation heading"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil1Y,
+                    opacity: tamil1Opacity,
+                  }
+            }
+            className="w-[15%] h-auto
+    object-contain will-change-transform"
+          />
           <motion.img
             src="/assets/couple/mss-name.png"
             alt="Tamil invitation heading"
@@ -283,10 +292,44 @@ export function InvitationHeroSection() {
                     opacity: tamil4Opacity,
                   }
             }
-            className="w-[70%] max-w-[340px] h-auto
+            className="w-[50%] max-w-[340px] h-auto
     object-contain will-change-transform"
           />
         </div>
+
+        <motion.img
+          src="/assets/couple/dec-lotus.png"
+          alt=""
+          aria-hidden="true"
+          loading="eager"
+          decoding="async"
+          style={
+            prefersReduced
+              ? {}
+              : {
+                  y: ornament2Y,
+                  opacity: ornament2Opacity,
+                }
+          }
+          className="w-[13%] h-auto
+  object-contain will-change-transform"
+        />
+        <motion.img
+          src="/assets/couple/greeting.png"
+          alt="Tamil invitation details"
+          loading="eager"
+          decoding="async"
+          style={
+            prefersReduced
+              ? {}
+              : {
+                  y: tamil5Y,
+                  opacity: tamil5Opacity,
+                }
+          }
+          className="w-[70%] max-w-[340px] h-auto
+  object-contain will-change-transform"
+        />
 
         {/* Left & Right Banana Leaves */}
         <motion.img
@@ -339,7 +382,7 @@ export function InvitationHeroSection() {
           loading="eager"
           decoding="async"
           style={prefersReduced ? {} : { x: rightX, opacity: sideOpacity }}
-          className="pointer-events-none select-none absolute right-0 bottom-[1%] z-20 w-[26.5%] max-w-[208px] h-auto object-contain will-change-transform"
+          className="pointer-events-none select-none absolute -right-[4px] bottom-[1%] z-20 w-[26.5%] max-w-[208px] h-auto object-contain will-change-transform"
         />
 
         {/* Wedding Date & Ornate Banner */}
