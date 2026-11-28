@@ -266,7 +266,7 @@ export function CountdownSection() {
                     z: 0.01,
                   }
             }
-            className="block shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+            className="block mb-3 shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
           />
 
           <div className="w-full min-h-0 flex justify-center items-center">
@@ -305,7 +305,7 @@ export function CountdownSection() {
                     z: 0.01,
                   }
             }
-            className="block shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+            className="block mt-3 shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
           />
 
           <motion.img
