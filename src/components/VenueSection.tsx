@@ -302,7 +302,7 @@ export function VenueSection() {
             />
           </h3>
 
-          <p className="font-serif-inv text-xs sm:text-base text-[#5A1812] mt-1.5 leading-relaxed">
+          <p className="font-serif-inv text-sm font-semibold sm:text-base text-[#5A1812] mt-1.5 leading-relaxed">
             6, Purasaiwalkam Bridge, 74, Ritherdon Rd, Vepery, Purasaiwakkam
             <br />
             Chennai, Tamil Nadu 600007
