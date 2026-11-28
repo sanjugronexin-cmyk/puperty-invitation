@@ -313,7 +313,7 @@ export function OpeningParallaxStage() {
                 ? {}
                 : { x: leftSlideX, opacity: leftRevealOpacity }
             }
-            className="pointer-events-none select-none absolute left-[20px] bottom-[8%] z-20 edge-lamp max-w-[170px] object-contain will-change-transform"
+            className="pointer-events-none select-none absolute left-[15px] bottom-[8%] z-20 edge-lamp max-w-[210px] object-contain will-change-transform"
           />
           <motion.img
             src="/assets/hero/lamp-right-home.png"
@@ -326,7 +326,7 @@ export function OpeningParallaxStage() {
                 ? {}
                 : { x: rightSlideX, opacity: rightRevealOpacity }
             }
-            className="pointer-events-none select-none absolute right-[20px] bottom-[8%] z-20 edge-lamp max-w-[170px] object-contain will-change-transform"
+            className="pointer-events-none select-none absolute right-[15px] bottom-[9%] z-20 edge-lamp max-w-[210px] object-contain will-change-transform"
           />
         </div>
 
