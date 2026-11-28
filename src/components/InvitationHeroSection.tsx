@@ -167,7 +167,6 @@ export function InvitationHeroSection() {
           className="pointer-events-none absolute inset-x-0 bottom-0 h-[23%] z-0 bg-gradient-to-b from-[#F5EBCE]/65 via-[#F2DFBE] to-[#F7EED7]"
         />
 
-        {/* Top Marigold & Mango Leaf Garlands */}
         <motion.div
           style={
             prefersReduced ? {} : { y: floralTopY, opacity: floralTopOpacity }
@@ -184,13 +183,11 @@ export function InvitationHeroSection() {
           />
         </motion.div>
 
-        {/* Tamil Typography - Staggered Scroll Reveal */}
         <div
-          className="relative z-30 pt-[7.5dvh] sm:pt-[8.5dvh]
+          className="relative z-30 pt-[1dvh] sm:pt-[1.5dvh]
   px-4 flex flex-col items-center justify-center
-  gap-2 sm:gap-3 pointer-events-none select-none"
+  gap-1 sm:gap-3 pointer-events-none select-none"
         >
-          {/* Tamil Image 1 */}
           <motion.img
             src="/assets/couple/dec-lotus.png"
             alt="Tamil invitation heading"
@@ -220,11 +217,10 @@ export function InvitationHeroSection() {
                     opacity: tamil1Opacity,
                   }
             }
-            className="w-[65%] max-w-[300px] h-auto
+            className="w-[55%] max-w-[300px] h-auto
     object-contain will-change-transform"
           />
 
-          {/* Tamil Image 2 */}
           <motion.img
             src="/assets/couple/puperty-greet.png"
             alt="Tamil invitation message"
@@ -238,11 +234,14 @@ export function InvitationHeroSection() {
                     opacity: tamil2Opacity,
                   }
             }
-            className="w-[75%] max-w-[360px] h-auto
+            className="w-[65%] max-w-[360px] h-auto
     object-contain will-change-transform"
           />
-
-          <motion.div
+          <motion.img
+            src="/assets/couple/dec-lotus.png"
+            alt="Tamil invitation heading"
+            loading="eager"
+            decoding="async"
             style={
               prefersReduced
                 ? {}
@@ -251,16 +250,10 @@ export function InvitationHeroSection() {
                     opacity: dividerOpacity,
                   }
             }
-            className="w-full flex justify-center
-    will-change-transform"
-          >
-            <ScrollFlourishDivider
-              className="max-w-[230px]
-      sm:max-w-[320px]"
-            />
-          </motion.div>
+            className="w-[15%] h-auto
+    object-contain will-change-transform"
+          />
 
-          {/* Tamil Image 3 */}
           <motion.img
             src="/assets/couple/puperty-title.png"
             alt="Tamil ceremony heading"
@@ -274,11 +267,10 @@ export function InvitationHeroSection() {
                     opacity: tamil3Opacity,
                   }
             }
-            className="w-[60%] max-w-[280px] h-auto
+            className="w-[35%] max-w-[280px] h-auto
     object-contain will-change-transform"
           />
 
-          {/* Tamil Image 4 */}
           <motion.img
             src="/assets/couple/jothisha-name.png"
             alt="Tamil ceremony details"
@@ -295,41 +287,40 @@ export function InvitationHeroSection() {
             className="w-[50%] max-w-[340px] h-auto
     object-contain will-change-transform"
           />
+          <motion.img
+            src="/assets/couple/dec-lotus.png"
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: ornament2Y,
+                    opacity: ornament2Opacity,
+                  }
+            }
+            className="w-[13%] h-auto
+  object-contain will-change-transform"
+          />
+          <motion.img
+            src="/assets/couple/greeting.png"
+            alt="Tamil invitation details"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil5Y,
+                    opacity: tamil5Opacity,
+                  }
+            }
+            className="w-[70%] max-w-[340px] h-auto
+  object-contain will-change-transform"
+          />
         </div>
-
-        <motion.img
-          src="/assets/couple/dec-lotus.png"
-          alt=""
-          aria-hidden="true"
-          loading="eager"
-          decoding="async"
-          style={
-            prefersReduced
-              ? {}
-              : {
-                  y: ornament2Y,
-                  opacity: ornament2Opacity,
-                }
-          }
-          className="w-[13%] h-auto
-  object-contain will-change-transform"
-        />
-        <motion.img
-          src="/assets/couple/greeting.png"
-          alt="Tamil invitation details"
-          loading="eager"
-          decoding="async"
-          style={
-            prefersReduced
-              ? {}
-              : {
-                  y: tamil5Y,
-                  opacity: tamil5Opacity,
-                }
-          }
-          className="w-[70%] max-w-[340px] h-auto
-  object-contain will-change-transform"
-        />
 
         {/* Left & Right Banana Leaves */}
         <motion.img
