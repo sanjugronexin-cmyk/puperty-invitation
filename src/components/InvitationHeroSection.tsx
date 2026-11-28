@@ -344,7 +344,7 @@ export function InvitationHeroSection() {
         {/* Standing Couple Portrait */}
         <motion.div
           style={prefersReduced ? {} : { y: coupleY, opacity: coupleOpacity }}
-          className="pointer-events-none select-none absolute inset-x-0 bottom-[18.5%] z-20 flex justify-center will-change-transform"
+          className="pointer-events-none select-none absolute inset-x-0 bottom-[20.5%] z-20 flex justify-center will-change-transform"
         >
           <img
             src="/assets/couple/oonjal.png"
