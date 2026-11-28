@@ -250,7 +250,7 @@ export function CountdownSection() {
             className="block w-[90%] max-w-[300px] max-h-[6svh] h-auto object-contain will-change-[transform,opacity]"
           />
 
-          <motion.img
+          {/* <motion.img
             src="/assets/countdown/dec-lotus-big.png"
             alt=""
             aria-hidden="true"
@@ -267,7 +267,7 @@ export function CountdownSection() {
                   }
             }
             className="block mb-3 shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
-          />
+          /> */}
 
           <div className="w-full my-3! min-h-0 flex justify-center items-center">
             <motion.img
@@ -289,7 +289,7 @@ export function CountdownSection() {
             />
           </div>
 
-          <motion.img
+          {/* <motion.img
             src="/assets/countdown/dec-lotus-big.png"
             alt=""
             aria-hidden="true"
@@ -306,7 +306,7 @@ export function CountdownSection() {
                   }
             }
             className="block mt-3 shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
-          />
+          /> */}
 
           <motion.img
             src="/assets/countdown/bottom-content.png"
