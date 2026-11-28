@@ -317,7 +317,7 @@ export function InvitationHeroSection() {
                     opacity: tamil5Opacity,
                   }
             }
-            className="w-full h-auto
+            className="w-[120%]! h-auto
   object-contain will-change-transform mt-2"
           />
         </div>
