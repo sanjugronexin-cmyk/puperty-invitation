@@ -326,7 +326,7 @@ export function OpeningParallaxStage() {
                 ? {}
                 : { x: rightSlideX, opacity: rightRevealOpacity }
             }
-            className="pointer-events-none select-none absolute right-[15px] bottom-[9%] z-20 edge-lamp max-w-[210px] object-contain will-change-transform"
+            className="pointer-events-none select-none absolute right-[15px] bottom-[9%] z-20 edge-lamp-right max-w-[210px] object-contain will-change-transform"
           />
         </div>
 

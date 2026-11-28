@@ -1,7 +1,12 @@
-import React, { useRef } from 'react';
-import { motion, useScroll, useTransform, useReducedMotion } from 'motion/react';
-import { GoldDiamondRule, ScrollFlourishDivider } from './Ornaments';
-import { ScrollLetters } from './ScrollLetters';
+import React, { useRef } from "react";
+import {
+  motion,
+  useScroll,
+  useTransform,
+  useReducedMotion,
+} from "motion/react";
+import { GoldDiamondRule, ScrollFlourishDivider } from "./Ornaments";
+import { ScrollLetters } from "./ScrollLetters";
 
 export function InvitationHeroSection() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -9,47 +14,152 @@ export function InvitationHeroSection() {
 
   const { scrollYProgress } = useScroll({
     target: sectionRef,
-    offset: ['start 90%', 'end 0%'],
+    offset: ["start 90%", "end 0%"],
   });
 
   // Top floral garland opens smoothly from top and stays settled
-  const floralTopY = useTransform(scrollYProgress, [0, 0.05, 0.42, 1], ['-38%', '-38%', '0%', '0%']);
-  const floralTopOpacity = useTransform(scrollYProgress, [0, 0.04, 0.28, 1], [0, 0, 1, 1]);
+  const floralTopY = useTransform(
+    scrollYProgress,
+    [0, 0.05, 0.42, 1],
+    ["-38%", "-38%", "0%", "0%"],
+  );
+  const floralTopOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.04, 0.28, 1],
+    [0, 0, 1, 1],
+  );
 
-  // Header typography reveals smoothly from top and stays settled
-  const headerY = useTransform(scrollYProgress, [0, 0.05, 0.38, 1], ['-22px', '-22px', '0px', '0px']);
-  const headerOpacity = useTransform(scrollYProgress, [0, 0.05, 0.3, 1], [0, 0, 1, 1]);
+  // Tamil Image 1 - Reveal from bottom
+  const tamil1Y = useTransform(
+    scrollYProgress,
+    [0, 0.05, 0.2, 1],
+    ["30px", "30px", "0px", "0px"],
+  );
+
+  const tamil1Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.05, 0.2, 1],
+    [0, 0, 1, 1],
+  );
+
+  // Tamil Image 2 - Reveal after Image 1
+  const tamil2Y = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.25, 1],
+    ["30px", "30px", "0px", "0px"],
+  );
+
+  const tamil2Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.25, 1],
+    [0, 0, 1, 1],
+  );
+
+  // Ornamental Divider - Reveal after Image 2
+  const dividerY = useTransform(
+    scrollYProgress,
+    [0, 0.15, 0.3, 1],
+    ["20px", "20px", "0px", "0px"],
+  );
+
+  const dividerOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.15, 0.3, 1],
+    [0, 0, 1, 1],
+  );
+
+  // Tamil Image 3 - Reveal after Divider
+  const tamil3Y = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.35, 1],
+    ["30px", "30px", "0px", "0px"],
+  );
+
+  const tamil3Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.2, 0.35, 1],
+    [0, 0, 1, 1],
+  );
+
+  // Tamil Image 4 - Final Reveal
+  const tamil4Y = useTransform(
+    scrollYProgress,
+    [0, 0.25, 0.4, 1],
+    ["30px", "30px", "0px", "0px"],
+  );
+
+  const tamil4Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.25, 0.4, 1],
+    [0, 0, 1, 1],
+  );
 
   // Left-side banana leaf & brass lamp slide in from left
-  const leftX = useTransform(scrollYProgress, [0, 0.1, 0.46, 1], ['-72px', '-72px', '0px', '0px']);
-  const sideOpacity = useTransform(scrollYProgress, [0, 0.08, 0.38, 1], [0, 0, 1, 1]);
+  const leftX = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.46, 1],
+    ["-72px", "-72px", "0px", "0px"],
+  );
+  const sideOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.08, 0.38, 1],
+    [0, 0, 1, 1],
+  );
 
   // Right-side banana leaf & brass lamp slide in from right
-  const rightX = useTransform(scrollYProgress, [0, 0.1, 0.46, 1], ['72px', '72px', '0px', '0px']);
+  const rightX = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.46, 1],
+    ["72px", "72px", "0px", "0px"],
+  );
 
   // Watercolor floral ground backdrop rises gently and stays settled
-  const floralBgY = useTransform(scrollYProgress, [0, 0.1, 0.46, 1], ['36px', '36px', '0px', '0px']);
-  const floralBgOpacity = useTransform(scrollYProgress, [0, 0.1, 0.4, 1], [0, 0, 1, 1]);
+  const floralBgY = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.46, 1],
+    ["36px", "36px", "0px", "0px"],
+  );
+  const floralBgOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.1, 0.4, 1],
+    [0, 0, 1, 1],
+  );
 
   // Temple background: reveals from bottom -> top on scroll, then drifts slowly upward & fades smoothly while moving to 3rd section
   const templeBgY = useTransform(
     scrollYProgress,
     [0, 0.08, 0.44, 0.62, 1],
-    ['95px', '95px', '0px', '-14px', '-115px']
+    ["95px", "95px", "0px", "-14px", "-115px"],
   );
   const templeBgOpacity = useTransform(
     scrollYProgress,
     [0, 0.08, 0.38, 0.62, 0.96, 1],
-    [0, 0, 1, 1, 0, 0]
+    [0, 0, 1, 1, 0, 0],
   );
 
   // Standing couple rises smoothly from bottom and stays settled
-  const coupleY = useTransform(scrollYProgress, [0, 0.12, 0.48, 1], ['52px', '52px', '0px', '0px']);
-  const coupleOpacity = useTransform(scrollYProgress, [0, 0.12, 0.42, 1], [0, 0, 1, 1]);
+  const coupleY = useTransform(
+    scrollYProgress,
+    [0, 0.12, 0.48, 1],
+    ["52px", "52px", "0px", "0px"],
+  );
+  const coupleOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.12, 0.42, 1],
+    [0, 0, 1, 1],
+  );
 
   // Wedding date ornament settles cleanly at bottom
-  const dateY = useTransform(scrollYProgress, [0, 0.16, 0.5, 1], ['24px', '24px', '0px', '0px']);
-  const dateOpacity = useTransform(scrollYProgress, [0, 0.16, 0.45, 1], [0, 0, 1, 1]);
+  const dateY = useTransform(
+    scrollYProgress,
+    [0, 0.16, 0.5, 1],
+    ["24px", "24px", "0px", "0px"],
+  );
+  const dateOpacity = useTransform(
+    scrollYProgress,
+    [0, 0.16, 0.45, 1],
+    [0, 0, 1, 1],
+  );
 
   return (
     <section
@@ -66,7 +176,9 @@ export function InvitationHeroSection() {
 
         {/* Top Marigold & Mango Leaf Garlands */}
         <motion.div
-          style={prefersReduced ? {} : { y: floralTopY, opacity: floralTopOpacity }}
+          style={
+            prefersReduced ? {} : { y: floralTopY, opacity: floralTopOpacity }
+          }
           className="pointer-events-none select-none absolute inset-x-0 top-0 z-20 w-full will-change-transform"
         >
           <img
@@ -79,80 +191,106 @@ export function InvitationHeroSection() {
           />
         </motion.div>
 
-        {/* Invitation Typography Header (from top + letter-by-letter side reveal) */}
-        <motion.div
-          style={prefersReduced ? {} : { y: headerY, opacity: headerOpacity }}
-          className="relative z-30 pt-[9.5dvh] sm:pt-[10.5dvh] px-4 text-center flex flex-col items-center will-change-transform"
+        {/* Tamil Typography - Staggered Scroll Reveal */}
+        <div
+          className="relative z-30 pt-[9.5dvh] sm:pt-[10.5dvh]
+  px-4 flex flex-col items-center justify-center
+  gap-2 sm:gap-3 pointer-events-none select-none"
         >
-          <p className="font-serif-inv text-[10px] sm:text-sm tracking-[0.14em] uppercase text-[#6B0F0D] leading-snug">
-            <ScrollLetters
-              text="TOGETHER WITH OUR FAMILIES"
-              progress={scrollYProgress}
-              start={0.05}
-              end={0.19}
-              fromX={-10}
+          {/* Tamil Image 1 */}
+          <motion.img
+            src="/assets/couple/mss-name.png"
+            alt="Tamil invitation heading"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil1Y,
+                    opacity: tamil1Opacity,
+                  }
+            }
+            className="w-[65%] max-w-[300px] h-auto
+    object-contain will-change-transform"
+          />
+
+          {/* Tamil Image 2 */}
+          <motion.img
+            src="/assets/couple/puperty-greet.png"
+            alt="Tamil invitation message"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil2Y,
+                    opacity: tamil2Opacity,
+                  }
+            }
+            className="w-[75%] max-w-[360px] h-auto
+    object-contain will-change-transform"
+          />
+
+          <motion.div
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: dividerY,
+                    opacity: dividerOpacity,
+                  }
+            }
+            className="w-full flex justify-center
+    will-change-transform"
+          >
+            <ScrollFlourishDivider
+              className="max-w-[230px]
+      sm:max-w-[320px]"
             />
-          </p>
-          <p className="font-serif-inv text-[10px] sm:text-sm tracking-[0.14em] uppercase text-[#6B0F0D] leading-snug mt-0.5">
-            <ScrollLetters
-              text="WE INVITE YOU TO CELEBRATE OUR"
-              progress={scrollYProgress}
-              start={0.1}
-              end={0.25}
-              fromX={-10}
-            />
-          </p>
+          </motion.div>
 
-          {/* Wedding Script with Flanking Gold Rules */}
-          <div className="flex items-center justify-center gap-2.5 sm:gap-5 mt-1 sm:mt-2">
-            <GoldDiamondRule side="right" className="w-10 sm:w-20" />
-            <h1 className="font-script text-[44px] sm:text-7xl text-[#7A1210] leading-none pt-0.5">
-              <ScrollLetters
-                text="Wedding"
-                progress={scrollYProgress}
-                start={0.16}
-                end={0.29}
-                fromX={-12}
-              />
-            </h1>
-            <GoldDiamondRule side="left" className="w-10 sm:w-20" />
-          </div>
+          {/* Tamil Image 3 */}
+          <motion.img
+            src="/assets/couple/puperty-title.png"
+            alt="Tamil ceremony heading"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil3Y,
+                    opacity: tamil3Opacity,
+                  }
+            }
+            className="w-[60%] max-w-[280px] h-auto
+    object-contain will-change-transform"
+          />
 
-          {/* Couple Names */}
-          <div className="mt-0.5 sm:mt-1 flex flex-col items-center">
-            <span className="font-serif-inv text-2xl sm:text-[42px] font-normal text-[#6B0F0D] tracking-wide leading-tight">
-              <ScrollLetters
-                text=""
-                progress={scrollYProgress}
-                start={0.21}
-                end={0.32}
-                fromX={-10}
-              />
-            </span>
-            <div className="flex items-center justify-center gap-2 my-0.5">
-              <GoldDiamondRule side="right" className="w-7 sm:w-11" />
-              <span className="font-serif-inv text-lg sm:text-3xl text-[#7A1210] font-normal leading-none">
-                &amp;
-              </span>
-              <GoldDiamondRule side="left" className="w-7 sm:w-11" />
-            </div>
-            <span className="font-serif-inv text-2xl sm:text-[42px] font-normal text-[#6B0F0D] tracking-wide leading-tight">
-              <ScrollLetters
-                text="N.Jagadeesh Gandhi"
-                progress={scrollYProgress}
-                start={0.27}
-                end={0.38}
-                fromX={-10}
-              />
-            </span>
-          </div>
-
-          <ScrollFlourishDivider className="mt-2 sm:mt-3.5 max-w-[230px] sm:max-w-[320px]" />
-        </motion.div>
+          {/* Tamil Image 4 */}
+          <motion.img
+            src="/assets/couple/jothisha-name.png"
+            alt="Tamil ceremony details"
+            loading="eager"
+            decoding="async"
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: tamil4Y,
+                    opacity: tamil4Opacity,
+                  }
+            }
+            className="w-[70%] max-w-[340px] h-auto
+    object-contain will-change-transform"
+          />
+        </div>
 
         {/* Left & Right Banana Leaves */}
         <motion.img
-          src="/assets/couple/banana-left.png"
+          src="/assets/couple/leaf-florance-left.png"
           alt=""
           aria-hidden="true"
           loading="eager"
@@ -161,7 +299,7 @@ export function InvitationHeroSection() {
           className="pointer-events-none select-none absolute left-0 top-[29.5%] z-20 edge-leaf max-w-[168px] object-contain will-change-transform"
         />
         <motion.img
-          src="/assets/couple/banana-right.png"
+          src="/assets/couple/leaf-florance-right.png"
           alt=""
           aria-hidden="true"
           loading="eager"
@@ -170,43 +308,13 @@ export function InvitationHeroSection() {
           className="pointer-events-none select-none absolute right-0 top-[29.5%] z-20 edge-leaf max-w-[154px] object-contain will-change-transform"
         />
 
-        {/* Temple Background: Reveals bottom -> top, drifts slowly up & fades smoothly toward Section 3 */}
-        <motion.div
-          style={prefersReduced ? {} : { y: templeBgY, opacity: templeBgOpacity }}
-          className="pointer-events-none select-none absolute inset-x-0 bottom-[35%] z-10 flex justify-center will-change-transform"
-        >
-          <img
-            src="/assets/couple/temple-background.png"
-            alt=""
-            aria-hidden="true"
-            loading="eager"
-            decoding="async"
-            className="w-[66%] max-w-[446px] h-auto object-contain"
-          />
-        </motion.div>
-
-        {/* Soft Watercolor Greenery & Floral Horizon Backdrop */}
-        <motion.div
-          style={prefersReduced ? {} : { y: floralBgY, opacity: floralBgOpacity }}
-          className="pointer-events-none select-none absolute inset-x-0 bottom-[19.5%] z-10 w-full will-change-transform"
-        >
-          <img
-            src="/assets/couple/floral-background.png"
-            alt=""
-            aria-hidden="true"
-            loading="eager"
-            decoding="async"
-            className="w-full h-auto object-contain object-bottom"
-          />
-        </motion.div>
-
         {/* Standing Couple Portrait */}
         <motion.div
           style={prefersReduced ? {} : { y: coupleY, opacity: coupleOpacity }}
           className="pointer-events-none select-none absolute inset-x-0 bottom-[18.5%] z-20 flex justify-center will-change-transform"
         >
           <img
-            src="/assets/couple/couple-illustration.png"
+            src="/assets/couple/oonjal.png"
             alt="puperty"
             loading="eager"
             decoding="async"
@@ -216,16 +324,16 @@ export function InvitationHeroSection() {
 
         {/* Bottom Corner Brass Lamps on Kalash */}
         <motion.img
-          src="/assets/couple/brass-lamp-left.png"
+          src="/assets/couple/group-left.png"
           alt=""
           aria-hidden="true"
           loading="eager"
           decoding="async"
           style={prefersReduced ? {} : { x: leftX, opacity: sideOpacity }}
-          className="pointer-events-none select-none absolute left-0 bottom-[1%] z-20 w-[25%] max-w-[194px] h-auto object-contain will-change-transform"
+          className="pointer-events-none select-none absolute -left-[8px] bottom-[1%] z-20 w-[25%] max-w-[194px] h-auto object-contain will-change-transform"
         />
         <motion.img
-          src="/assets/couple/brass-lamp-right.png"
+          src="/assets/couple/group-right.png"
           alt=""
           aria-hidden="true"
           loading="eager"
