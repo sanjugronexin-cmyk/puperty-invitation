@@ -285,7 +285,7 @@ export function CountdownSection() {
                       z: 0.01,
                     }
               }
-              className="block w-[70%] max-w-[400px] max-h-[28svh] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+              className="block my-3 w-[70%] max-w-[400px] max-h-[28svh] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
             />
           </div>
 
