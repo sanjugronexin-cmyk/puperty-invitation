@@ -182,7 +182,7 @@ export function VenueSection() {
                   opacity: tamil1Opacity,
                 }
           }
-          className="block shrink-0 w-[85%] max-w-[400px] h-auto object-contain will-change-[transform,opacity]"
+          className="block shrink-0 w-[65%] max-w-[400px] h-auto object-contain will-change-[transform,opacity]"
         />
 
         <motion.img
