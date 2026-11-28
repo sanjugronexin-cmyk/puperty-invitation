@@ -184,9 +184,9 @@ export function InvitationHeroSection() {
         </motion.div>
 
         <div
-          className="relative z-30 pt-[1dvh] sm:pt-[1.5dvh]
+          className="relative z-30 pt-[3dvh] sm:pt-[4dvh]
   px-4 flex flex-col items-center justify-center
-  gap-1 sm:gap-3 pointer-events-none select-none"
+  gap-1.5 sm:gap-3 pointer-events-none select-none"
         >
           <motion.img
             src="/assets/couple/dec-lotus.png"
@@ -234,7 +234,7 @@ export function InvitationHeroSection() {
                     opacity: tamil2Opacity,
                   }
             }
-            className="w-[70%] max-w-[360px] h-auto
+            className="w-[75%] max-w-[360px] h-auto
     object-contain will-change-transform"
           />
           <motion.img
@@ -267,7 +267,7 @@ export function InvitationHeroSection() {
                     opacity: tamil3Opacity,
                   }
             }
-            className="w-[45%] max-w-[280px] h-auto
+            className="w-[60%] max-w-[280px] h-auto
     object-contain will-change-transform"
           />
 
@@ -287,7 +287,7 @@ export function InvitationHeroSection() {
             className="w-[55%] max-w-[340px] h-auto
     object-contain will-change-transform"
           />
-          <motion.img
+          {/* <motion.img
             src="/assets/couple/dec-lotus.png"
             alt=""
             aria-hidden="true"
@@ -319,7 +319,7 @@ export function InvitationHeroSection() {
             }
             className="w-[120%]! h-auto
   object-contain will-change-transform mt-2"
-          />
+          /> */}
         </div>
 
         <motion.img
@@ -351,7 +351,7 @@ export function InvitationHeroSection() {
             alt="puperty"
             loading="eager"
             decoding="async"
-            className="h-[min(41dvh,80vw)] max-h-[430px] w-auto object-contain object-bottom mt-4"
+            className="h-[min(41dvh,80vw)] max-h-[430px] w-auto object-contain object-bottom"
           />
         </motion.div>
 
