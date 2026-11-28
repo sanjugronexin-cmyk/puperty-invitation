@@ -1,9 +1,9 @@
-import { OpeningParallaxStage } from './components/OpeningParallaxStage';
-import { InvitationHeroSection } from './components/InvitationHeroSection';
-import { CountdownSection } from './components/CountdownSection';
-import { VenueSection } from './components/VenueSection';
-import { BlessingsSection } from './components/BlessingsSection';
-import { FloatingAudioPlayer } from './components/FloatingAudioPlayer';
+import { OpeningParallaxStage } from "./components/OpeningParallaxStage";
+import { InvitationHeroSection } from "./components/InvitationHeroSection";
+import { CountdownSection } from "./components/CountdownSection";
+import { VenueSection } from "./components/VenueSection";
+import { BlessingsSection } from "./components/BlessingsSection";
+import { FloatingAudioPlayer } from "./components/FloatingAudioPlayer";
 
 export default function App() {
   return (
@@ -15,6 +15,7 @@ export default function App() {
         <VenueSection />
         <BlessingsSection />
       </main>
+
       <FloatingAudioPlayer />
     </div>
   );
