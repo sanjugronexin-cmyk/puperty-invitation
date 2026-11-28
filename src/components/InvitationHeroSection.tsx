@@ -351,7 +351,7 @@ export function InvitationHeroSection() {
             alt="puperty"
             loading="eager"
             decoding="async"
-            className="h-[min(41dvh,80vw)] max-h-[430px] w-auto object-contain object-bottom"
+            className="h-[min(41dvh,80vw)] max-h-[430px] w-auto object-contain object-bottom mt-4"
           />
         </motion.div>
 
