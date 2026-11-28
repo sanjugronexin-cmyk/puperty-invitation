@@ -217,7 +217,7 @@ export function InvitationHeroSection() {
                     opacity: tamil1Opacity,
                   }
             }
-            className="w-[55%] max-w-[300px] h-auto
+            className="w-[60%] max-w-[300px] h-auto
     object-contain will-change-transform"
           />
 
@@ -234,7 +234,7 @@ export function InvitationHeroSection() {
                     opacity: tamil2Opacity,
                   }
             }
-            className="w-[65%] max-w-[360px] h-auto
+            className="w-[70%] max-w-[360px] h-auto
     object-contain will-change-transform"
           />
           <motion.img
@@ -267,7 +267,7 @@ export function InvitationHeroSection() {
                     opacity: tamil3Opacity,
                   }
             }
-            className="w-[35%] max-w-[280px] h-auto
+            className="w-[45%] max-w-[280px] h-auto
     object-contain will-change-transform"
           />
 
@@ -284,7 +284,7 @@ export function InvitationHeroSection() {
                     opacity: tamil4Opacity,
                   }
             }
-            className="w-[50%] max-w-[340px] h-auto
+            className="w-[55%] max-w-[340px] h-auto
     object-contain will-change-transform"
           />
           <motion.img
@@ -317,7 +317,7 @@ export function InvitationHeroSection() {
                     opacity: tamil5Opacity,
                   }
             }
-            className="w-[70%] max-w-[340px] h-auto
+            className="w-[85%] max-w-[340px] h-auto
   object-contain will-change-transform"
           />
         </div>
