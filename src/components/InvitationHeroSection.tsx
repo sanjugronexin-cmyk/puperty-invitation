@@ -122,7 +122,7 @@ export function InvitationHeroSection() {
           <div className="mt-0.5 sm:mt-1 flex flex-col items-center">
             <span className="font-serif-inv text-2xl sm:text-[42px] font-normal text-[#6B0F0D] tracking-wide leading-tight">
               <ScrollLetters
-                text="N.Sai Shruthi"
+                text=""
                 progress={scrollYProgress}
                 start={0.21}
                 end={0.32}
@@ -207,7 +207,7 @@ export function InvitationHeroSection() {
         >
           <img
             src="/assets/couple/couple-illustration.png"
-            alt="Shruthi and Jagadeesh in traditional South Indian wedding attire"
+            alt="puperty"
             loading="eager"
             decoding="async"
             className="h-[min(41dvh,80vw)] max-h-[430px] w-auto object-contain object-bottom"

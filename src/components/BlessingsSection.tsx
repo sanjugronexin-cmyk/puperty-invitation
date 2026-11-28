@@ -159,7 +159,7 @@ export function BlessingsSection() {
         </p>
         <p className="font-script text-4xl sm:text-6xl text-[#7A1210] mt-1 leading-tight">
           <ScrollLetters
-            text="Shruthi  & Jagadeesh"
+            text=""
             progress={signoffProgress}
             start={0.12}
             end={0.38}

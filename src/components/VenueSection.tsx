@@ -9,11 +9,11 @@ const MAPS_DIRECTIONS_URL = 'https://maps.app.goo.gl/DKfMkWhNb9nrm1fFA';
 
 const GOOGLE_CALENDAR_SAVE_URL =
   'https://calendar.google.com/calendar/render?action=TEMPLATE' +
-  '&text=Shruthi+%26+Jagadeesh+Wedding' +
-  '&dates=20261129T060000/20261129T073000' +
+  '&text=Joshitha+Puperty' +
+  '&dates=20261213/20261213' +
   '&ctz=Asia/Kolkata' +
-  '&details=Together+with+our+families%2C+we+warmly+invite+you+to+celebrate+the+wedding+of+Shruthi+%26+Jagadeesh.' +
-  '&location=Shree+Venkatesh+Mahal%2C+Zamin+Pallavaram%2C+Chennai';
+  '&details=Together+with+our+families%2C+we+heartly+invite+you+to+the+puperty.' +
+  '&location=YMCA+Auditorium%2C+Purasaiwakkam%2C+Chennai';
   
 export function VenueSection() {
   const headerRef = useRef<HTMLDivElement>(null);
@@ -171,7 +171,7 @@ export function VenueSection() {
         </div>
 
         <h3 className="font-serif-inv text-2xl sm:text-4xl font-bold text-[#6B0F0D] mt-2 tracking-wide">
-          <ScrollLetters text="Shree Venkatesh Mahal" progress={detailsProgress} start={0.08} end={0.26} fromX={-10} />
+          <ScrollLetters text="YMCA Auditorium" progress={detailsProgress} start={0.08} end={0.26} fromX={-10} />
         </h3>
         <p className="font-serif-inv text-xs sm:text-base text-[#5A1812] mt-1.5 leading-relaxed">
           200 Feet Radial Road, Pallava Garden, Zamin Pallavaram
