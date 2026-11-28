@@ -49,27 +49,39 @@ export function CountdownSection() {
     [0, 0, 1, 1],
   );
 
-  const tamil2Y = useTransform(
+  const lotus1Y = useTransform(
     scrollYProgress,
     [0, 0.1, 0.25, 1],
-    [30, 30, 0, 0],
+    [12, 12, 0, 0],
   );
 
-  const tamil2Opacity = useTransform(
+  const lotus1Opacity = useTransform(
     scrollYProgress,
     [0, 0.1, 0.25, 1],
     [0, 0, 1, 1],
   );
 
-  const tamil3Y = useTransform(
+  const lotus2Y = useTransform(
     scrollYProgress,
-    [0, 0.15, 0.3, 1],
-    [30, 30, 0, 0],
+    [0, 0.2, 0.45, 1],
+    [12, 12, 0, 0],
   );
 
-  const tamil3Opacity = useTransform(
+  const lotus2Opacity = useTransform(
     scrollYProgress,
-    [0, 0.15, 0.3, 1],
+    [0, 0.2, 0.45, 1],
+    [0, 0, 1, 1],
+  );
+
+  const lotus3Y = useTransform(
+    scrollYProgress,
+    [0, 0.25, 0.5, 1],
+    [12, 12, 0, 0],
+  );
+
+  const lotus3Opacity = useTransform(
+    scrollYProgress,
+    [0, 0.25, 0.5, 1],
     [0, 0, 1, 1],
   );
 
@@ -134,6 +146,7 @@ export function CountdownSection() {
       className="relative w-full h-[185svh]"
     >
       <div className="sticky top-0 h-[100svh] w-full overflow-hidden parchment-glow">
+
         <div
           className="pointer-events-none absolute inset-0 z-10 overflow-hidden"
           aria-hidden="true"
@@ -185,6 +198,7 @@ export function CountdownSection() {
         </motion.div>
 
         <div className="relative z-20 h-full w-full flex flex-col items-center justify-center pt-[8svh] pb-[22svh] px-4 sm:px-8 gap-1 sm:gap-2 pointer-events-none select-none">
+
           <motion.img
             src="/assets/couple/dec-lotus.png"
             alt=""
@@ -242,15 +256,17 @@ export function CountdownSection() {
             aria-hidden="true"
             loading="eager"
             decoding="async"
+            draggable={false}
             style={
               prefersReduced
                 ? {}
                 : {
-                    y: tamil2Y,
-                    opacity: tamil2Opacity,
+                    y: lotus1Y,
+                    opacity: lotus1Opacity,
+                    z: 0.01,
                   }
             }
-            className="w-[50%] h-auto object-contain will-change-transform"
+            className="block shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
           />
 
           <div className="w-full min-h-0 flex justify-center items-center">
@@ -271,24 +287,26 @@ export function CountdownSection() {
               }
               className="block w-[70%] max-w-[400px] max-h-[28svh] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
             />
-
           </div>
-            <motion.img
-              src="/assets/countdown/dec-lotus-big.png"
-              alt=""
-              aria-hidden="true"
-              loading="eager"
-              decoding="async"
-              style={
-                prefersReduced
-                  ? {}
-                  : {
-                      y: tamil3Y,
-                      opacity: tamil3Opacity,
-                    }
-              }
-              className="w-[50%] h-auto object-contain will-change-transform"
-            />
+
+          <motion.img
+            src="/assets/countdown/dec-lotus-big.png"
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="async"
+            draggable={false}
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: lotus2Y,
+                    opacity: lotus2Opacity,
+                    z: 0.01,
+                  }
+            }
+            className="block shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+          />
 
           <motion.img
             src="/assets/countdown/bottom-content.png"
@@ -306,22 +324,26 @@ export function CountdownSection() {
             }
             className="block w-[120%]! h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
           />
-                      <motion.img
-              src="/assets/countdown/dec-lotus-big.png"
-              alt=""
-              aria-hidden="true"
-              loading="eager"
-              decoding="async"
-              style={
-                prefersReduced
-                  ? {}
-                  : {
-                      y: bottomImageY,
-                      opacity: bottomImageOpacity,
-                    }
-              }
-              className="w-[50%] h-auto object-contain will-change-transform"
-            />
+
+          <motion.img
+            src="/assets/countdown/dec-lotus-big.png"
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="async"
+            draggable={false}
+            style={
+              prefersReduced
+                ? {}
+                : {
+                    y: lotus3Y,
+                    opacity: lotus3Opacity,
+                    z: 0.01,
+                  }
+            }
+            className="block shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+          />
+
         </div>
 
         <motion.img
@@ -416,6 +438,7 @@ export function CountdownSection() {
           }
           className="pointer-events-none select-none absolute right-0 bottom-0 z-10 w-[20%] max-w-[160px] max-h-[14svh] h-auto object-contain object-right-bottom will-change-transform"
         />
+
       </div>
     </section>
   );
