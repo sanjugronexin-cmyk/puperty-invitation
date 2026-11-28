@@ -384,7 +384,7 @@ export function InvitationHeroSection() {
               className="w-full h-auto object-contain"
             />
 
-            <div className="absolute inset-0 flex items-center justify-center gap-1.5 sm:gap-3 px-3 text-[#6B0F0D] font-serif-inv text-[12px] min-[390px]:text-[13px] sm:text-xl font-semibold tracking-wide">
+            <div className="absolute inset-0 flex items-center justify-center gap-1.5 sm:gap-3 px-3 text-[#6B0F0D] font-serif-inv text-[14px] min-[390px]:text-[13px] sm:text-xl font-semibold tracking-wide">
 
               <span className="inline-block w-2.5 sm:w-5 h-[1px] bg-[#C8962E]" />
 

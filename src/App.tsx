@@ -1,8 +1,6 @@
-import React from 'react';
 import { OpeningParallaxStage } from './components/OpeningParallaxStage';
 import { InvitationHeroSection } from './components/InvitationHeroSection';
 import { CountdownSection } from './components/CountdownSection';
-import { CelebrationsSection } from './components/CelebrationsSection';
 import { VenueSection } from './components/VenueSection';
 import { BlessingsSection } from './components/BlessingsSection';
 import { FloatingAudioPlayer } from './components/FloatingAudioPlayer';
@@ -14,7 +12,6 @@ export default function App() {
         <OpeningParallaxStage />
         <InvitationHeroSection />
         <CountdownSection />
-        {/* <CelebrationsSection /> */}
         <VenueSection />
         <BlessingsSection />
       </main>

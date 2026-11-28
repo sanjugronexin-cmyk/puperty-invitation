@@ -226,8 +226,8 @@ export function OpeningParallaxStage() {
               className="mt-1 sm:mt-1.5 flex items-center justify-center w-full px-4 will-change-transform"
             >
               <img
-                src="/assets/wedding/thirumana-azhaipithal.png"
-                alt="திருமண அழைப்பிதழ்"
+                src="/assets/hero/title.png"
+                alt="அழைப்பிதழ்"
                 loading="eager"
                 decoding="async"
                 className="w-[62%] max-w-[360px] h-auto object-contain"
