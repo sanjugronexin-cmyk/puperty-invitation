@@ -127,7 +127,16 @@ export function OpeningParallaxStage() {
             aria-hidden="true"
             className="pointer-events-none absolute inset-x-0 bottom-0 h-[22%] z-0 overflow-hidden"
           >
-            <div className="absolute inset-0 bg-[#E4D9CE]" />
+            <div className="absolute inset-0">
+            <img
+            src="/assets/hero/thinnai.png"
+            alt=""
+            aria-hidden="true"
+            loading="eager"
+            decoding="async"
+            className="w-full h-auto object-contain object-top"
+          />
+            </div>
             <svg
               viewBox="0 0 720 320"
               preserveAspectRatio="none"
@@ -304,7 +313,7 @@ export function OpeningParallaxStage() {
                 ? {}
                 : { x: leftSlideX, opacity: leftRevealOpacity }
             }
-            className="pointer-events-none select-none absolute left-0 bottom-[2%] z-20 edge-lamp max-w-[152px] object-contain will-change-transform"
+            className="pointer-events-none select-none absolute left-[20px] bottom-[2%] z-20 edge-lamp max-w-[170px] object-contain will-change-transform"
           />
           <motion.img
             src="/assets/hero/lamp-right-home.png"
@@ -317,7 +326,7 @@ export function OpeningParallaxStage() {
                 ? {}
                 : { x: rightSlideX, opacity: rightRevealOpacity }
             }
-            className="pointer-events-none select-none absolute right-0 bottom-[2%] z-20 edge-lamp max-w-[152px] object-contain will-change-transform"
+            className="pointer-events-none select-none absolute right-[20px] bottom-[2%] z-20 edge-lamp max-w-[170px] object-contain will-change-transform"
           />
         </div>
 
