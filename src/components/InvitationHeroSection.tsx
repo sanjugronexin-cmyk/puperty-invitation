@@ -317,12 +317,11 @@ export function InvitationHeroSection() {
                     opacity: tamil5Opacity,
                   }
             }
-            className="w-[85%] max-w-[340px] h-auto
-  object-contain will-change-transform"
+            className="w-full h-auto
+  object-contain will-change-transform mt-2"
           />
         </div>
 
-        {/* Left & Right Banana Leaves */}
         <motion.img
           src="/assets/couple/leaf-florance-left.png"
           alt=""
@@ -381,9 +380,6 @@ export function InvitationHeroSection() {
           style={prefersReduced ? {} : { y: dateY, opacity: dateOpacity }}
           className="pointer-events-none select-none absolute inset-x-0 bottom-[4.5%] z-30 flex flex-col items-center text-center will-change-transform"
         >
-          <p className="font-serif-inv text-[11px] sm:text-sm tracking-[0.14em] uppercase text-[#6B0F0D] mb-1.5 font-medium">
-            DATE
-          </p>
           <div className="relative inline-flex items-center justify-center w-[58%] sm:w-[52%] max-w-[350px]">
             <img
               src="/assets/couple/date-ornament.png"
