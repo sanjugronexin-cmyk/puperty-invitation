@@ -287,39 +287,6 @@ export function InvitationHeroSection() {
             className="w-[55%] max-w-[340px] h-auto
     object-contain will-change-transform"
           />
-          {/* <motion.img
-            src="/assets/couple/dec-lotus.png"
-            alt=""
-            aria-hidden="true"
-            loading="eager"
-            decoding="async"
-            style={
-              prefersReduced
-                ? {}
-                : {
-                    y: ornament2Y,
-                    opacity: ornament2Opacity,
-                  }
-            }
-            className="w-[13%] h-auto
-  object-contain will-change-transform"
-          />
-          <motion.img
-            src="/assets/couple/greeting.png"
-            alt="Tamil invitation details"
-            loading="eager"
-            decoding="async"
-            style={
-              prefersReduced
-                ? {}
-                : {
-                    y: tamil5Y,
-                    opacity: tamil5Opacity,
-                  }
-            }
-            className="w-[120%]! h-auto
-  object-contain will-change-transform mt-2"
-          /> */}
         </div>
 
         <motion.img
@@ -378,7 +345,7 @@ export function InvitationHeroSection() {
         {/* Wedding Date & Ornate Banner */}
         <motion.div
           style={prefersReduced ? {} : { y: dateY, opacity: dateOpacity }}
-          className="pointer-events-none select-none absolute inset-x-0 bottom-[4.5%] z-30 flex flex-col items-center text-center will-change-transform"
+          className="pointer-events-none select-none absolute inset-x-0 bottom-[9%] z-30 flex flex-col items-center text-center will-change-transform"
         >
           <div className="relative inline-flex items-center justify-center w-[58%] sm:w-[52%] max-w-[350px]">
             <img
