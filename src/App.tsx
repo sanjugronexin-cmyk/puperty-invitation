@@ -14,7 +14,7 @@ export default function App() {
         <OpeningParallaxStage />
         <InvitationHeroSection />
         <CountdownSection />
-        <CelebrationsSection />
+        {/* <CelebrationsSection /> */}
         <VenueSection />
         <BlessingsSection />
       </main>
