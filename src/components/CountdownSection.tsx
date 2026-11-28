@@ -269,7 +269,7 @@ export function CountdownSection() {
             className="block mb-3 shrink-0 w-[50%] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
           />
 
-          <div className="w-full min-h-0 flex justify-center items-center">
+          <div className="w-full my-3! min-h-0 flex justify-center items-center">
             <motion.img
               src="/assets/countdown/joshitha-profile.png"
               alt="Ceremony illustration"
@@ -285,7 +285,7 @@ export function CountdownSection() {
                       z: 0.01,
                     }
               }
-              className="block my-3 w-[70%] max-w-[400px] max-h-[28svh] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
+              className="block w-[70%] max-w-[400px] max-h-[28svh] h-auto object-contain [backface-visibility:hidden] will-change-[transform,opacity]"
             />
           </div>
 
